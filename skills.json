@@ -182,7 +182,7 @@
       "name": "to-spec-or-ticket",
       "path": "skills/to-spec-or-ticket",
       "summary": "依需求直接拆票、先發布 spec 再接續拆票，或提出下一步建議。",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "license": "MIT",
       "author": "sevenflankse",
       "tags": [
