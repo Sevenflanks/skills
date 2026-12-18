@@ -8,6 +8,7 @@
 
 | Skill | 版本 | 狀態 | 說明 | 路徑 |
 | --- | --- | --- | --- | --- |
+| `build-ppt` | `0.1.0` | stable | 從主題共作簡報、依文件製作投影片，或重構既有 PowerPoint。先釐清報告目的與大綱，再製作與預覽可編輯的 PPTX。 | [`skills/build-ppt/`](skills/build-ppt/) |
 | `code-intent-comments` | `0.1.0` | stable | 引導 agent 以白話繁中撰寫高價值程式註解，補足 class 責任、核心邏輯、CR、相容性與高風險脈絡。 | [`skills/code-intent-comments/`](skills/code-intent-comments/) |
 | `daily-work-log` | `1.0.0` | stable | GitHub 預設、明確 Session／合併與手動補充；保留完整證據、分段診斷與有界補報。 | [`skills/daily-work-log/`](skills/daily-work-log/) |
 | `erp-daily-work-log` | `0.6.0` | stable | 三種來源與手動工作整合至 ERP，保留歸屬、工時、完整預覽、授權與讀回。 | [`skills/erp-daily-work-log/`](skills/erp-daily-work-log/) |

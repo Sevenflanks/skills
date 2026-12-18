@@ -3,6 +3,21 @@
   "repository": "Sevenflanks/skills",
   "skills": [
     {
+      "name": "build-ppt",
+      "path": "skills/build-ppt",
+      "summary": "從主題共作簡報、依文件製作投影片，或重構既有 PowerPoint。先釐清報告目的與大綱，再製作與預覽可編輯的 PPTX。",
+      "version": "0.1.0",
+      "license": "MIT",
+      "author": "sevenflankse",
+      "tags": [
+        "presentation",
+        "powerpoint",
+        "pptx",
+        "slides"
+      ],
+      "status": "stable"
+    },
+    {
       "name": "code-intent-comments",
       "path": "skills/code-intent-comments",
       "summary": "引導 agent 以白話繁中撰寫高價值程式註解，補足 class 責任、核心邏輯、CR、相容性與高風險脈絡。",
